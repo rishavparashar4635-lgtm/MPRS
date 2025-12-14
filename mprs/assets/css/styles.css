@@ -1,0 +1,44 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow-y: auto;
+  }
+  
+  /* Push footer styles */
+  .wrapper {
+    min-height: 100%;
+    margin-bottom: -50px; /* Negative margin equals footer height */
+  }
+  .push {
+    height: 50px; /* Footer height */
+  }
+  
+  footer {
+    height: 50px;
+    background-color: #343a40;
+    color: #fff;
+    text-align: center;
+    line-height: 50px;
+  }
+  
+  /* Your additional custom styles can follow here */
+
+
+  /* -------------------------------------------------------------------
+   “How We Solve The Problem” boxed section
+------------------------------------------------------------------- */
+.how-we-work {
+  background-color: #f8f9fa;     /* very light gray */
+  border-radius: 0.5rem;         /* rounded corners */
+  padding: 2rem;                 /* generous padding */
+  margin: 3rem 0;                /* vertical spacing */
+}
+.how-we-work .section-header {
+  text-align: left;              /* left-align the heading */
+}
+@media (max-width: 767px) {
+  .how-we-work {
+    padding: 1rem;
+    margin: 2rem 0;
+  }
+}
